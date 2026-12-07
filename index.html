@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="es" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#080809" />
+  <title>NEXO | MÉTODOS VIP — Aprende a Sacar Cuentas Digitales</title>
+  <meta name="description" content="Accede a 3 grupos VIP de métodos streaming para aprender desde cero a sacar cuentas de Netflix, Disney+, HBO Max, Canva Pro, Spotify y más." />
+
+  <!-- Fuentes Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #080809;
+      color: #ffffff;
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+
+    .scrollbar-none::-webkit-scrollbar {
+      display: none;
+    }
+    .scrollbar-none {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Scrollbar estilizado para el modal de métodos */
+    .custom-scroll::-webkit-scrollbar {
+      width: 6px;
+    }
+    .custom-scroll::-webkit-scrollbar-track {
+      background: rgba(255, 255, 255, 0.03);
+      border-radius: 9999px;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: rgba(139, 92, 246, 0.55);
+      border-radius: 9999px;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb:hover {
+      background: rgba(167, 139, 250, 0.85);
+    }
+
+    /* Animaciones Marquee Doble Carrusel */
+    @keyframes marqueeLeft {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    @keyframes marqueeRight {
+      0% { transform: translateX(-50%); }
+      100% { transform: translateX(0%); }
+    }
+
+    .animate-marquee-left {
+      display: flex;
+      width: max-content;
+      animation: marqueeLeft 45s linear infinite;
+    }
+    .animate-marquee-right {
+      display: flex;
+      width: max-content;
+      animation: marqueeRight 45s linear infinite;
+    }
+    .animate-marquee-left:hover,
+    .animate-marquee-right:hover {
+      animation-play-state: paused;
+    }
+
+    /* Brillo en botones principales */
+    .btn-shimmer {
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-shimmer::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.25), transparent);
+      transform: skewX(-20deg);
+      animation: shimmer 3.2s infinite;
+    }
+    @keyframes shimmer {
+      0% { left: -100%; }
+      50%, 100% { left: 160%; }
+    }
+
+    .glow-purple {
+      box-shadow: 0 10px 30px -5px rgba(139, 92, 246, 0.45);
+    }
+    .glow-purple:hover {
+      box-shadow: 0 14px 38px -4px rgba(167, 139, 250, 0.65);
+    }
+  </style>
+</head>
+<body class="bg-[#080809] text-white antialiased overflow-x-clip selection:bg-violet-600 selection:text-white">
+
+  <div class="min-h-[100dvh] bg-[#080809] text-white flex flex-col">
+
+    <!-- ===================================================================== -->
+    <!-- GUIA: ENCABEZADO SUPERIOR (LOGO, ENLACES DEL MENÚ Y BOTÓN PRINCIPAL)  -->
+    <!-- ===================================================================== -->
+    <header class="sticky top-0 z-40 w-full bg-[#080809]/90 backdrop-blur-2xl border-b border-white/[0.08]">
+      <div class="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 h-14 sm:h-16 flex items-center justify-between gap-2">
+        <div class="flex items-center min-w-0">
+          <a href="#" class="font-extrabold text-base sm:text-2xl tracking-wider sm:tracking-widest text-white flex items-center select-none truncate">
+            <span>NEXO</span>
+            <span class="text-neutral-600 mx-1.5 sm:mx-2 font-light">|</span>
+            <span class="text-violet-400">MÉTODOS VIP<span class="text-white text-xs sm:text-base align-super ml-0.5 font-black">™</span></span>
+          </a>
+        </div>
+
+        <nav class="hidden md:flex items-center gap-7 lg:gap-8 text-xs font-bold uppercase tracking-wider text-neutral-400">
+          <a href="#metodos-disponibles" class="hover:text-white transition-colors">Métodos</a>
+          <a href="#capturas" class="hover:text-white transition-colors">Interior del Grupo</a>
+          <a href="#metodos-lista" class="hover:text-white transition-colors">Categorías</a>
+          <a href="#acceso" class="hover:text-white transition-colors">Acceso VIP</a>
+        </nav>
+
+        <div class="flex items-center shrink-0">
+          <a href="#acceso" class="px-4 sm:px-6 py-2 sm:py-2.5 rounded-full bg-violet-600 hover:bg-violet-500 text-white font-extrabold text-[11px] sm:text-xs uppercase tracking-wider transition-all duration-200 shadow-lg shadow-violet-950/60 cursor-pointer active:scale-95">
+            UNIRME AHORA
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="flex-1 w-full">
+
+      <!-- =================================================================== -->
+      <!-- GUIA: PORTADA PRINCIPAL (TÍTULO AZUL ELÉCTRICO Y BOTONES DE ACCIÓN)  -->
+      <!-- =================================================================== -->
+      <section class="relative pt-5 sm:pt-8 pb-8 sm:pb-12 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[500px] sm:w-[800px] h-[350px] bg-violet-600/15 rounded-full blur-[140px] pointer-events-none"></div>
+
+        <div class="relative z-10 flex flex-col items-center text-center space-y-4 sm:space-y-5">
+          <div class="space-y-2.5 sm:space-y-3 max-w-4xl mx-auto">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-violet-500/10 border border-violet-500/30 text-violet-400 text-[10px] sm:text-xs font-mono font-bold tracking-widest uppercase">
+              <span class="w-1.5 h-1.5 rounded-full bg-violet-400 animate-pulse"></span>
+              3 GRUPOS VIP · MÉTODOS ACTUALIZADOS
+            </div>
+            <h1 class="text-2xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight leading-[1.08] uppercase max-w-4xl mx-auto">
+              APRENDE DESDE CERO A SACAR <span class="bg-gradient-to-r from-[#38a3ff] via-[#0084ff] to-[#60b5ff] bg-clip-text text-transparent">CUENTAS STREAMING</span> Y DIGITALES.
+            </h1>
+          </div>
+
+          <!-- =============================================================== -->
+          <!-- GUIA: REPRODUCTOR DE VIDEO DE YOUTUBE                           -->
+          <!-- Para cambiar el video en el futuro: copia el código "Insertar" de -->
+          <!-- YouTube y reemplaza el <iframe ...> completo aquí abajo.        -->
+          <!-- Mantén las clases: class="w-full h-full border-0" para que     -->
+          <!-- se adapte bien en celular y PC.                                 -->
+          <!-- =============================================================== -->
+          <div class="w-full max-w-[780px] sm:max-w-[800px] mx-auto shadow-2xl">
+            <div class="relative group">
+              <div class="relative rounded-2xl sm:rounded-3xl p-1 sm:p-1.5 bg-gradient-to-b from-neutral-800/90 via-neutral-900/95 to-neutral-950 border border-neutral-800 shadow-2xl shadow-black overflow-hidden">
+                <div class="flex items-center justify-between px-3.5 sm:px-5 py-2 sm:py-2.5 bg-neutral-950/90 border-b border-neutral-900/80 rounded-t-xl sm:rounded-t-2xl">
+                  <div class="flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-violet-500 animate-pulse"></span>
+                    <span class="text-[10px] sm:text-xs font-black uppercase tracking-widest text-neutral-200">
+                      EXPLICACIÓN DEL GRUPO VIP DE MÉTODOS
+                    </span>
+                  </div>
+                  <div class="flex items-center gap-2 text-[10px] font-mono text-neutral-500 uppercase tracking-wider">
+                    <span class="hidden sm:inline">TUTORIALES PASO A PASO</span>
+                    <span class="hidden sm:inline">•</span>
+                    <a href="https://youtu.be/AjMGMp7Pvmc" target="_blank" rel="noopener noreferrer" class="text-neutral-400 hover:text-white transition-colors">
+                      Ver en YouTube ↗
+                    </a>
+                  </div>
+                </div>
+
+                <div class="relative w-full aspect-video bg-black rounded-b-xl sm:rounded-b-2xl overflow-hidden">
+                  <iframe width="560" height="315" src="https://www.youtube.com/embed/AjMGMp7Pvmc?si=34InJaPVB6ZnDxox" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="w-full h-full border-0"></iframe>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="text-xs sm:text-base text-neutral-300 font-medium leading-relaxed max-w-2xl mx-auto tracking-wide uppercase">
+            Accede a 3 grupos privados con clases grabadas, métodos por BINs, CCs, Pago Legal y chat global en <strong class="text-white font-black">NEXO | MÉTODOS VIP</strong>.
+          </p>
+
+          <!-- BOTONES HERO -->
+          <div class="w-full max-w-[760px] mx-auto flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 pt-1">
+            <a href="#acceso" class="w-full sm:flex-1 py-4 px-6 rounded-2xl bg-violet-600 hover:bg-violet-500 text-white font-black text-xs sm:text-sm uppercase tracking-wider transition-all duration-300 cursor-pointer active:scale-[0.98] flex items-center justify-center gap-2 group btn-shimmer glow-purple">
+              <span>QUIERO INGRESAR AL GRUPO VIP</span>
+              <span class="transition-transform duration-300 group-hover:translate-x-1.5 font-bold">→</span>
+            </a>
+            <a href="#capturas" class="w-full sm:flex-1 py-3.5 sm:py-4 px-6 rounded-2xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.12] hover:border-white/25 text-white font-bold text-xs sm:text-sm uppercase tracking-wider transition-all duration-300 cursor-pointer active:scale-[0.98] flex items-center justify-center gap-2 group hover:shadow-lg">
+              <span>VER CAPTURAS POR DENTRO</span>
+              <svg class="w-4 h-4 text-violet-400 transition-transform duration-300 group-hover:scale-110" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- GUIA: TÍTULO DEL CARRUSEL, BOTÓN DE LISTA COMPLETA Y DOBLE CARRUSEL -->
+      <!-- Las tarjetas se generan desde el script de abajo (fila1Tarjetas y    -->
+      <!-- fila2Tarjetas).                                                     -->
+      <!-- =================================================================== -->
+      <section id="metodos-disponibles" class="relative w-full pt-8 sm:pt-12 pb-6 sm:pb-10 bg-[#080809] border-y border-white/[0.06] overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="space-y-1">
+            <div class="inline-flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-violet-500 animate-pulse"></span>
+              <span class="text-[10px] font-mono font-bold uppercase tracking-widest text-violet-400">CATÁLOGO EN CONSTANTE ACTUALIZACIÓN</span>
+            </div>
+            <h2 class="text-xl sm:text-3xl font-black text-white uppercase tracking-tight">
+              Métodos disponibles dentro de los grupos
+            </h2>
+          </div>
+
+          <button
+            type="button"
+            onclick="openModal('methodsModal')"
+            class="w-full sm:w-auto px-5 py-3 rounded-2xl bg-violet-500/15 hover:bg-violet-600 border border-violet-500/45 text-violet-300 hover:text-white font-extrabold text-xs uppercase tracking-wider transition-all duration-200 cursor-pointer flex items-center justify-center gap-2 shrink-0"
+          >
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+            <span>Ver lista completa</span>
+          </button>
+        </div>
+
+        <div class="relative w-full overflow-hidden py-3 sm:py-5 space-y-4 sm:space-y-5 select-none">
+          <div class="absolute top-0 bottom-0 left-0 w-16 sm:w-32 bg-gradient-to-r from-[#080809] to-transparent z-20 pointer-events-none"></div>
+          <div class="absolute top-0 bottom-0 right-0 w-16 sm:w-32 bg-gradient-to-l from-[#080809] to-transparent z-20 pointer-events-none"></div>
+
+          <!-- Fila 1 -->
+          <div class="w-full overflow-hidden flex">
+            <div id="marquee-row-1" class="animate-marquee-left flex gap-3 sm:gap-5"></div>
+          </div>
+
+          <!-- Fila 2 -->
+          <div class="w-full overflow-hidden flex">
+            <div id="marquee-row-2" class="animate-marquee-right flex gap-3 sm:gap-5"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- GUIA: CARRUSEL DE CAPTURAS DEL INTERIOR (M1.jpg a M9.jpg)           -->
+      <!-- Las imágenes se editan abajo en la lista "capturasGrupo".           -->
+      <!-- =================================================================== -->
+      <section id="capturas" class="py-16 sm:py-24 bg-neutral-950/60 border-t border-neutral-900/60 relative select-none">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+            <div class="space-y-3 max-w-2xl">
+              <div class="inline-flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-violet-500 animate-pulse"></span>
+                <span class="text-[10px] sm:text-xs font-black uppercase tracking-[0.2em] text-violet-400">CAPTURAS REALES</span>
+              </div>
+              <h3 class="text-2xl sm:text-4xl md:text-5xl font-black text-white uppercase tracking-tight">
+                Mira los grupos por dentro
+              </h3>
+              <p class="text-xs sm:text-sm text-neutral-400 max-w-xl leading-relaxed">
+                Toca cualquier captura para ampliarla y revisar los temas, tutoriales y métodos reales dentro de los 3 grupos VIP.
+              </p>
+            </div>
+
+            <div class="flex items-center gap-3 shrink-0 self-start md:self-auto">
+              <button id="prev-capture" aria-label="Anterior captura" class="w-11 h-11 rounded-full border flex items-center justify-center text-lg font-bold transition-all shadow-lg cursor-pointer bg-neutral-900 border-neutral-700 text-white hover:bg-violet-600 hover:border-violet-600 hover:scale-105 active:scale-95">
+                ‹
+              </button>
+              <button id="next-capture" aria-label="Siguiente captura" class="w-11 h-11 rounded-full border flex items-center justify-center text-lg font-bold transition-all shadow-lg cursor-pointer bg-neutral-900 border-neutral-700 text-white hover:bg-violet-600 hover:border-violet-600 hover:scale-105 active:scale-95">
+                ›
+              </button>
+            </div>
+          </div>
+
+          <div class="relative -mx-4 sm:-mx-6 lg:-mx-8 px-4 sm:px-6 lg:px-8">
+            <div class="absolute top-0 bottom-0 left-0 w-8 sm:w-16 bg-gradient-to-r from-[#080809] to-transparent z-10 pointer-events-none"></div>
+            <div class="absolute top-0 bottom-0 right-0 w-8 sm:w-16 bg-gradient-to-l from-[#080809] to-transparent z-10 pointer-events-none"></div>
+
+            <div id="captures-container" class="flex gap-4 sm:gap-6 overflow-x-auto scrollbar-none scroll-smooth pb-4 pt-1 snap-x snap-mandatory"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- GUIA: TARJETA DE ACCESO VIP ($19.99), CUPONES, PANEL STREAMING Y WEB -->
+      <!-- Aquí se cambia el precio base, los beneficios incluidos y el botón  -->
+      <!-- hacia https://nexostream-vip.netlify.app/.                        -->
+      <!-- =================================================================== -->
+      <section id="acceso" class="py-16 sm:py-28 bg-[#080809] px-4 sm:px-6 lg:px-8 border-t border-white/[0.08]">
+        <div class="max-w-4xl mx-auto space-y-12">
+          <div class="text-center space-y-3 max-w-2xl mx-auto">
+            <span class="text-[10px] font-black uppercase tracking-widest text-violet-400">PAGO ÚNICO · ACCESO PERMANENTE</span>
+            <h3 class="text-3xl sm:text-5xl font-black text-white tracking-tight uppercase">Ingresa a los 3 Grupos VIP</h3>
+            <p class="text-xs sm:text-base text-neutral-400">
+              Sin mensualidades. Un solo pago te da entrada permanente a los grupos, Panel Streaming, actualizaciones y chat global.
+            </p>
+          </div>
+
+          <!-- TARJETA PRINCIPAL DE ACCESO -->
+          <div class="max-w-lg mx-auto relative flex flex-col p-7 sm:p-10 rounded-3xl bg-[#101014]/90 backdrop-blur-2xl border-2 border-violet-500/70 shadow-[0_0_45px_rgba(139,92,246,0.22)]">
+            <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-gradient-to-r from-violet-600 to-fuchsia-600 text-white text-[10px] font-black uppercase tracking-widest py-1.5 px-4 rounded-full shadow-lg whitespace-nowrap">
+              3 GRUPOS VIP + PANEL STREAMING
+            </div>
+
+            <div class="text-center space-y-2 mb-6">
+              <span class="text-[10px] font-mono uppercase tracking-wider px-2.5 py-0.5 rounded font-bold bg-violet-500/15 text-violet-300 border border-violet-500/30">
+                ACCESO DE POR VIDA
+              </span>
+              <h4 class="text-2xl font-black text-white">Membresía Métodos Streaming VIP</h4>
+
+              <!-- PRECIO NORMAL -->
+              <div id="price-normal" class="flex items-baseline justify-center gap-1.5 pt-2">
+                <span class="text-4xl sm:text-5xl font-black text-white">$19.99</span>
+                <span class="text-xs sm:text-sm text-neutral-400 font-medium">USD / pago único</span>
+              </div>
+
+              <!-- PRECIO CON CUPÓN -->
+              <div id="price-discounted" class="hidden flex-col items-center pt-2 space-y-1">
+                <span class="text-sm text-neutral-500 line-through">$19.99 USD</span>
+                <div class="flex items-baseline gap-1.5">
+                  <span id="new-price-text" class="text-4xl sm:text-5xl font-black text-emerald-400">$15.00</span>
+                  <span class="text-xs sm:text-sm text-neutral-400 font-medium">USD / pago único</span>
+                </div>
+                <span class="text-[11px] font-bold text-emerald-400 bg-emerald-950/80 border border-emerald-800/60 px-3 py-0.5 rounded-full">
+                  CUPÓN APLICADO ✅
+                </span>
+              </div>
+            </div>
+
+            <!-- CAJA DE CUPÓN -->
+            <div id="coupon-box" class="mb-6">
+              <div class="flex gap-2">
+                <input
+                  id="coupon-input"
+                  type="text"
+                  placeholder="¿Tienes un código de descuento?"
+                  class="flex-1 px-4 py-3 rounded-xl bg-white/[0.04] border border-white/10 text-xs sm:text-sm text-white placeholder-neutral-500 uppercase focus:outline-none focus:border-violet-500"
+                />
+                <button
+                  type="button"
+                  onclick="aplicarCupon()"
+                  class="px-5 py-3 rounded-xl bg-violet-500/15 hover:bg-violet-600 border border-violet-500/40 text-violet-300 hover:text-white font-bold text-xs uppercase tracking-wider transition-all cursor-pointer"
+                >
+                  Aplicar
+                </button>
+              </div>
+              <p id="coupon-msg" class="text-center text-xs mt-2 min-h-[16px] font-medium"></p>
+            </div>
+
+            <!-- LISTA DE INCLUIDOS -->
+            <ul class="space-y-3 mb-8 text-xs sm:text-sm text-neutral-300">
+              <li class="flex items-start gap-3">
+                <span class="text-violet-400 font-bold mt-0.5">✦</span>
+                <span><strong>Acceso permanente</strong> a los 3 Grupos VIP sin pagos recurrentes.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-emerald-400 font-bold mt-0.5">✦</span>
+                <span><strong>Incluye Panel Streaming</strong> para abastecerte o revender de inmediato.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-violet-400 font-bold mt-0.5">✦</span>
+                <span><strong>CLASES DESDE LO BÁSICO:</strong> aprende aunque nunca hayas sacado una cuenta.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-violet-400 font-bold mt-0.5">✦</span>
+                <span><strong>VIDEOS TUTORIALES</strong> paso a paso y clases en vivo.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-violet-400 font-bold mt-0.5">✦</span>
+                <span><strong>ACTUALIZACIONES</strong> constantes de métodos y <strong>CHAT GLOBAL</strong> exclusivo compra/venta.</span>
+              </li>
+            </ul>
+
+            <div class="space-y-3">
+              <a
+                id="btn-buy-vip"
+                href="https://wa.me/593991296279?text=Hola%2C%20quiero%20el%20acceso%20al%20Grupo%20VIP%20de%20M%C3%A9todos%20+%20Panel%20Streaming%20por%20%2419.99"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full block text-center py-4 rounded-2xl bg-violet-600 hover:bg-violet-500 text-white font-black text-sm uppercase tracking-wider transition-all duration-300 shadow-lg hover:scale-[1.02] active:scale-[0.98] btn-shimmer glow-purple"
+              >
+                INGRESAR AL GRUPO VIP →
+              </a>
+
+              <a
+                href="https://nexostream-vip.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full block text-center py-3.5 rounded-2xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.14] text-neutral-200 hover:text-white font-bold text-xs uppercase tracking-wider transition-all"
+              >
+                🌐 Ir a la Web de Información Principal
+              </a>
+            </div>
+            <p class="text-[10px] text-center text-neutral-500 uppercase tracking-wider mt-3">
+              Activación inmediata vía WhatsApp · Binance Pay / Transferencia
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- GUIA: CATEGORÍAS GENERALES DE MÉTODOS (TARJETAS DE RESUMEN)         -->
+      <!-- =================================================================== -->
+      <section id="metodos-lista" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+        <div class="text-center space-y-3 max-w-2xl mx-auto">
+          <span class="text-[10px] font-black uppercase tracking-widest text-violet-400">CONTENIDO DEL GRUPO</span>
+          <h3 class="text-2xl sm:text-4xl font-black text-white uppercase tracking-tight">
+            Métodos disponibles adentro
+          </h3>
+          <p class="text-xs sm:text-sm text-neutral-400">
+            Todo organizado para que elijas el método que mejor te funcione.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div class="p-7 rounded-[28px] bg-[#101016]/85 border border-white/[0.09] space-y-3 hover:border-violet-500/40 transition-all">
+            <div class="w-10 h-10 rounded-xl bg-violet-500/15 border border-violet-500/30 flex items-center justify-center text-violet-400 font-bold">01</div>
+            <h4 class="text-lg font-black text-white">Métodos por BINs</h4>
+            <p class="text-xs sm:text-sm text-neutral-400 font-light leading-relaxed">
+              Aprende a utilizar BINs vigentes, pasarelas, VPNs y configuraciones exactas para activar pruebas y suscripciones.
+            </p>
+          </div>
+
+          <div class="p-7 rounded-[28px] bg-[#101016]/85 border border-white/[0.09] space-y-3 hover:border-violet-500/40 transition-all">
+            <div class="w-10 h-10 rounded-xl bg-violet-500/15 border border-violet-500/30 flex items-center justify-center text-violet-400 font-bold">02</div>
+            <h4 class="text-lg font-black text-white">Métodos por CCs Premium</h4>
+            <p class="text-xs sm:text-sm text-neutral-400 font-light leading-relaxed">
+              Guías explicadas paso a paso para trabajar con tarjetas y plataformas internacionales de forma efectiva.
+            </p>
+          </div>
+
+          <div class="p-7 rounded-[28px] bg-[#101016]/85 border border-white/[0.09] space-y-3 hover:border-violet-500/40 transition-all">
+            <div class="w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-bold">03</div>
+            <h4 class="text-lg font-black text-white">Métodos Legales</h4>
+            <p class="text-xs sm:text-sm text-neutral-400 font-light leading-relaxed">
+              Aprovecha promociones oficiales, facturación regional y métodos estables sin caídas ni bloqueos.
+            </p>
+          </div>
+
+          <div class="p-7 rounded-[28px] bg-[#101016]/85 border border-white/[0.09] space-y-3 hover:border-violet-500/40 transition-all">
+            <div class="w-10 h-10 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-400 font-bold">04</div>
+            <h4 class="text-lg font-black text-white">Combos y Hits Premium</h4>
+            <p class="text-xs sm:text-sm text-neutral-400 font-light leading-relaxed">
+              Acceso a herramientas, checkers y recursos para obtener cuentas listas para usar o revender.
+            </p>
+          </div>
+
+          <div class="p-7 rounded-[28px] bg-[#101016]/85 border border-white/[0.09] space-y-3 hover:border-violet-500/40 transition-all">
+            <div class="w-10 h-10 rounded-xl bg-sky-500/15 border border-sky-500/30 flex items-center justify-center text-sky-400 font-bold">05</div>
+            <h4 class="text-lg font-black text-white">Pines y Tarjetas Virtuales</h4>
+            <p class="text-xs sm:text-sm text-neutral-400 font-light leading-relaxed">
+              Aprende dónde conseguir pines digitales y tarjetas virtuales para tus activaciones.
+            </p>
+          </div>
+
+          <div class="p-7 rounded-[28px] bg-gradient-to-br from-violet-950/40 to-[#101016] border border-violet-500/30 space-y-3 flex flex-col justify-between">
+            <div class="space-y-2">
+              <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-violet-400">COMUNIDAD ACTIVA</span>
+              <h4 class="text-lg font-black text-white">Y muchos métodos más...</h4>
+              <p class="text-xs sm:text-sm text-neutral-300 font-light leading-relaxed">
+                Todo lo que ves en las capturas y las nuevas actualizaciones que se suben cada semana.
+              </p>
+            </div>
+            <button type="button" onclick="openModal('methodsModal')" class="text-xs font-bold text-violet-400 hover:text-white transition-colors pt-2 inline-flex items-center gap-1 cursor-pointer text-left">
+              <span>Ver lista completa de métodos</span>
+              <span>→</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- GUIA: CIERRE FINAL Y BOTONES DE WHATSAPP / WEB PRINCIPAL            -->
+      <!-- =================================================================== -->
+      <section class="relative py-20 sm:py-28 overflow-hidden text-center px-4 sm:px-6 lg:px-8 border-t border-white/[0.06]">
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-violet-600/15 rounded-full blur-[130px] pointer-events-none"></div>
+        <div class="relative z-10 max-w-3xl mx-auto space-y-6 sm:space-y-8">
+          <div class="space-y-3">
+            <span class="text-[10px] font-black uppercase tracking-widest text-violet-400">DEJA DE DEPENDER DE TERCEROS</span>
+            <h3 class="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight uppercase">
+              Aprende a crear tus propias cuentas y multiplica tus ganancias.
+            </h3>
+            <p class="text-xs sm:text-base text-neutral-400 max-w-xl mx-auto">
+              Únete hoy a los 3 Grupos VIP de Métodos Streaming + Panel Streaming y empieza a producir tu propio stock.
+            </p>
+          </div>
+          <div class="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">
+            <a href="https://wa.me/593991296279?text=Hola%2C%20quiero%20ingresar%20a%20los%203%20Grupos%20VIP%20de%20M%C3%A9todos%20Streaming%20+%20Panel%20Streaming." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-8 sm:px-12 py-4 sm:py-5 rounded-full bg-violet-600 hover:bg-violet-500 text-white font-black text-xs sm:text-sm uppercase tracking-wider transition-all duration-300 cursor-pointer active:scale-[0.98] inline-flex items-center justify-center gap-2.5 group btn-shimmer glow-purple">
+              <span>INGRESAR AHORA POR WHATSAPP</span>
+              <span class="group-hover:translate-x-1.5 transition-transform duration-300 font-bold">→</span>
+            </a>
+            <a href="https://nexostream-vip.netlify.app/" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-7 sm:px-9 py-4 sm:py-5 rounded-full bg-neutral-900/90 hover:bg-neutral-800 border border-neutral-700/80 hover:border-neutral-500 text-white font-extrabold text-xs sm:text-sm uppercase tracking-wider transition-all duration-300 shadow-xl cursor-pointer active:scale-[0.98] inline-flex items-center justify-center gap-2">
+              <span>🌐 Ir a la Web de Información</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- GUIA: PIE DE PÁGINA (FOOTER)                                          -->
+    <!-- ===================================================================== -->
+    <footer class="w-full bg-[#080809] border-t border-white/[0.08] py-8 pb-28 sm:pb-14 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
+        <div class="flex items-center gap-2 text-center sm:text-left">
+          <span class="font-extrabold tracking-widest text-white">NEXO | MÉTODOS VIP™</span>
+          <span>· © 2026 Todos los derechos reservados.</span>
+        </div>
+        <div class="flex items-center gap-6">
+          <a href="https://nexostream-vip.netlify.app/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Web de Información</a>
+          <a href="https://wa.me/593991296279" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition-colors flex items-center gap-1.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- GUIA: GLOBO FLOTANTE DE WHATSAPP (SUBIDO PARA EVITAR PUBLICIDAD)       -->
+  <!-- Para moverlo más arriba o abajo, cambia bottom-24 y sm:bottom-20.     -->
+  <!-- ===================================================================== -->
+  <div class="fixed bottom-24 sm:bottom-20 right-4 sm:right-6 z-40 flex items-center gap-3 select-none">
+    <div id="wa-bubble" class="hidden sm:flex items-center gap-2.5 px-3.5 py-2 rounded-2xl bg-neutral-950/95 border border-neutral-800 text-xs shadow-2xl backdrop-blur-xl">
+      <span class="relative flex h-2 w-2">
+        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+        <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+      </span>
+      <a href="https://wa.me/593991296279?text=%C2%A1Hola!%20Tengo%20una%20duda%20sobre%20los%20Grupos%20VIP%20de%20M%C3%A9todos." target="_blank" rel="noopener noreferrer" class="flex flex-col text-left hover:opacity-90 transition-opacity">
+        <span class="text-white font-bold tracking-tight text-[11px]">¿Tienes preguntas?</span>
+        <span class="text-neutral-400 text-[10px]">Chatea con Soporte</span>
+      </a>
+      <button type="button" onclick="document.getElementById('wa-bubble').remove()" class="ml-1 p-1 text-neutral-500 hover:text-white rounded-lg hover:bg-neutral-900 transition-colors cursor-pointer" title="Cerrar mensaje">
+        ✕
+      </button>
+    </div>
+
+    <a href="https://wa.me/593991296279?text=%C2%A1Hola!%20Quisiera%20ingresar%20a%20los%20Grupos%20VIP%20de%20M%C3%A9todos." target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp" class="relative group flex items-center justify-center w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white shadow-xl shadow-emerald-950/60 hover:shadow-emerald-500/40 hover:scale-110 active:scale-95 transition-all duration-300 cursor-pointer">
+      <span class="absolute inset-0 rounded-full bg-[#25D366] opacity-30 animate-ping group-hover:opacity-50"></span>
+      <svg class="w-7 h-7 sm:w-8 sm:h-8 fill-current relative z-10 transition-transform duration-300 group-hover:rotate-6" viewBox="0 0 24 24">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path>
+      </svg>
+      <span class="absolute top-0 right-0 w-3.5 h-3.5 bg-emerald-300 border-2 border-black rounded-full z-20"></span>
+    </a>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- GUIA: VENTANA EMERGENTE (MODAL) DE LA LISTA COMPLETA DE MÉTODOS       -->
+  <!-- ===================================================================== -->
+  <div id="methodsModal" onclick="closeModal('methodsModal')" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-md items-center justify-center p-3 sm:p-5">
+    <div onclick="event.stopPropagation()" class="relative max-w-3xl w-full bg-[#101014] border border-white/15 rounded-3xl p-5 sm:p-7 shadow-2xl flex flex-col max-h-[88vh]">
+      <div class="flex items-start justify-between gap-4 pb-4 border-b border-white/[0.08]">
+        <div>
+          <span class="text-[10px] font-mono font-bold uppercase tracking-widest text-violet-400">CONTENIDO DE LOS 3 GRUPOS VIP</span>
+          <h3 class="text-xl sm:text-2xl font-black text-white uppercase tracking-tight mt-0.5">Métodos Disponibles</h3>
+        </div>
+        <button type="button" onclick="closeModal('methodsModal')" class="w-9 h-9 rounded-full bg-white/[0.06] hover:bg-violet-600 text-white font-bold flex items-center justify-center transition-colors cursor-pointer shrink-0">
+          ✕
+        </button>
+      </div>
+
+      <!-- Buscador -->
+      <div class="py-4 space-y-2">
+        <div class="relative">
+          <svg class="w-4 h-4 text-neutral-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+          </svg>
+          <input
+            id="methodSearchInput"
+            type="text"
+            oninput="filterMethods()"
+            placeholder="Buscar método (ej: Netflix, BINs, ChatGPT, Canva, Spotify...)"
+            class="w-full pl-10 pr-4 py-3 rounded-xl bg-white/[0.04] border border-white/10 text-xs sm:text-sm text-white placeholder-neutral-500 focus:outline-none focus:border-violet-500 transition-colors"
+          />
+        </div>
+        <div class="flex items-center justify-between text-[11px] text-neutral-400 px-1">
+          <span id="methodCountLabel">Todos los métodos incluidos en tu acceso</span>
+          <span class="text-violet-400 font-semibold">Actualizados semanalmente</span>
+        </div>
+      </div>
+
+      <!-- Lista -->
+      <div id="methodsListContainer" class="flex-1 overflow-y-auto custom-scroll pr-1 space-y-2"></div>
+
+      <!-- Pie Modal -->
+      <div class="pt-4 mt-4 border-t border-white/[0.08] flex flex-col sm:flex-row items-center justify-between gap-3">
+        <p class="text-xs text-neutral-400 text-center sm:text-left">¿Listo para aprender y sacar tus propias cuentas?</p>
+        <a href="#acceso" onclick="closeModal('methodsModal')" class="w-full sm:w-auto px-6 py-3 rounded-xl bg-violet-600 hover:bg-violet-500 text-white font-black text-xs uppercase tracking-wider text-center transition-all">
+          ENTRAR AL GRUPO VIP →
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- GUIA: VENTANA EMERGENTE PARA VER CUALQUIER CAPTURA AMPLIADA           -->
+  <!-- ===================================================================== -->
+  <div id="lightboxModal" onclick="closeModal('lightboxModal')" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-md items-center justify-center p-4">
+    <div onclick="event.stopPropagation()" class="relative max-w-lg w-full bg-neutral-900 border border-neutral-800 rounded-3xl p-4 shadow-2xl">
+      <button type="button" onclick="closeModal('lightboxModal')" class="absolute -top-3 -right-3 w-9 h-9 rounded-full bg-violet-600 text-white font-bold flex items-center justify-center shadow-lg cursor-pointer">✕</button>
+      <img id="lightboxImg" src="" alt="Captura ampliada" class="w-full max-h-[80vh] object-contain rounded-2xl bg-black" />
+      <p id="lightboxCaption" class="text-center text-xs text-neutral-400 mt-3 font-medium"></p>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // GUIA: NÚMERO DE WHATSAPP PRINCIPAL
+    // =========================================================================
+    const WHATSAPP_NUMBER = "593991296279";
+
+    // =========================================================================
+    // GUIA: TARJETAS DEL DOBLE CARRUSEL SUPERIOR (FILA 1 Y FILA 2)
+    // Agrega, borra o edita objetos aquí para cambiar los cuadros del carrusel.
+    // =========================================================================
+    const fila1Tarjetas = [
+      { titulo: "NETFLIX 4K & PERFILES", subtitulo: "Pago Legal, Nigeria & BIN", color: "from-red-950 to-neutral-950", borde: "border-red-500/30", cat: "Streaming" },
+      { titulo: "DISNEY+ PREMIUM + ESPN", subtitulo: "Activación & Método BIN", color: "from-blue-950 to-neutral-950", borde: "border-blue-500/30", cat: "Streaming" },
+      { titulo: "MAX / HBO MAX PLATINO", subtitulo: "Mensual & Anual", color: "from-purple-950 to-neutral-950", borde: "border-purple-500/30", cat: "Streaming" },
+      { titulo: "CANVA PRO & PANEL", subtitulo: "Autopay & Cuentas Maestras", color: "from-cyan-950 to-neutral-950", borde: "border-cyan-500/30", cat: "Diseño" },
+      { titulo: "SPOTIFY PREMIUM", subtitulo: "3 Meses & Método CCs", color: "from-emerald-950 to-neutral-950", borde: "border-emerald-500/30", cat: "Música" },
+      { titulo: "AMAZON PRIME VIDEO", subtitulo: "6 Meses & Truco Sin Número", color: "from-sky-950 to-neutral-950", borde: "border-sky-500/30", cat: "Streaming" },
+      { titulo: "YOUTUBE PREMIUM", subtitulo: "3 Meses Sin Anuncios", color: "from-rose-950 to-neutral-950", borde: "border-rose-500/30", cat: "Streaming" },
+      { titulo: "CRUNCHYROLL & VIKI", subtitulo: "Mensual & Anual", color: "from-orange-950 to-neutral-950", borde: "border-orange-500/30", cat: "Anime & Series" },
+      { titulo: "PARAMOUNT+, APPLE TV & MUBI", subtitulo: "Peacock TV, FlixOlé & Tidal", color: "from-indigo-950 to-neutral-950", borde: "border-indigo-500/30", cat: "Streaming" }
+    ];
+
+    const fila2Tarjetas = [
+      { titulo: "CHATGPT PLUS & GEMINI PRO", subtitulo: "4 Meses & 12-18 Meses", color: "from-teal-950 to-neutral-950", borde: "border-teal-500/30", cat: "Inteligencia Artificial" },
+      { titulo: "ADOBE CREATIVE CLOUD", subtitulo: "4 Meses, Photoshop & Express", color: "from-fuchsia-950 to-neutral-950", borde: "border-fuchsia-500/30", cat: "Software" },
+      { titulo: "CLASES BÁSICAS DE BINS", subtitulo: "Explicado Desde Cero", color: "from-violet-950 to-neutral-950", borde: "border-violet-500/30", cat: "BINs" },
+      { titulo: "MÉTODO SHOP DE CCS", subtitulo: "Streaming, IA, Gaming y Más", color: "from-amber-950 to-neutral-950", borde: "border-amber-500/30", cat: "Shop CCs" },
+      { titulo: "NORDVPN & SURFSHARK", subtitulo: "VPNs Premium 2 y 3 Meses", color: "from-cyan-950 to-neutral-950", borde: "border-cyan-500/30", cat: "VPNs" },
+      { titulo: "FREE FIRE, STEAM & PS4/PS5", subtitulo: "Recargas & Juegos Digitales", color: "from-pink-950 to-neutral-950", borde: "border-pink-500/30", cat: "Gaming" },
+      { titulo: "MICROSOFT 365 & WINDOWS", subtitulo: "Licencias Originales & Autodesk", color: "from-blue-950 to-neutral-950", borde: "border-blue-500/30", cat: "Software" },
+      { titulo: "GMAIL INFINITO & CORREO EDU", subtitulo: "Extrapolar Correos & Panel SMS", color: "from-emerald-950 to-neutral-950", borde: "border-emerald-500/30", cat: "Herramientas" },
+      { titulo: "OPENBULLET, HITS & CHECKERS", subtitulo: "Combos ULP, Cookies & Wallets", color: "from-purple-950 to-neutral-950", borde: "border-purple-500/30", cat: "Avanzado" }
+    ];
+
+    function renderMarqueeCards(containerId, items) {
+      const container = document.getElementById(containerId);
+      const loopItems = [...items, ...items];
+      container.innerHTML = loopItems.map(item => `
+        <div onclick="openModal('methodsModal')" class="w-60 sm:w-68 aspect-video rounded-2xl bg-gradient-to-br ${item.color} border ${item.borde} hover:border-violet-400 p-5 flex flex-col justify-between flex-shrink-0 shadow-xl cursor-pointer transition-all hover:scale-[1.03]">
+          <span class="text-[10px] font-mono uppercase tracking-widest text-neutral-400">${item.cat}</span>
+          <div>
+            <h4 class="text-sm sm:text-base font-black text-white tracking-tight leading-snug">${item.titulo}</h4>
+            <p class="text-xs text-neutral-300 mt-1">${item.subtitulo}</p>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    renderMarqueeCards("marquee-row-1", fila1Tarjetas);
+    renderMarqueeCards("marquee-row-2", fila2Tarjetas);
+
+    // =========================================================================
+    // GUIA: LISTA COMPLETA DEL BOTÓN "VER LISTA COMPLETA" (CON BUSCADOR)
+    // Agrega o quita líneas aquí para actualizar la ventana emergente.
+    // =========================================================================
+    const listaMetodosCompleta = [
+      { titulo: "Método Netflix Renovable & Perfiles Extras", categoria: "Pago Legal" },
+      { titulo: "Método Netflix (Región Nigeria)", categoria: "Pago Legal" },
+      { titulo: "Método Disney+ Premium + ESPN", categoria: "Pago Legal" },
+      { titulo: "Método Max / HBO Max (Platino & Estándar)", categoria: "Pago Legal" },
+      { titulo: "Método Prime Video 6 Meses & Renovable", categoria: "Pago Legal" },
+      { titulo: "Método Spotify Premium 3 Meses", categoria: "Pago Legal" },
+      { titulo: "Método YouTube Premium 3 Meses", categoria: "Pago Legal" },
+      { titulo: "Método Crunchyroll (Mensual y Anual)", categoria: "Pago Legal" },
+      { titulo: "Método Paramount+ Renovable", categoria: "Pago Legal" },
+      { titulo: "Método Tidal Music Renovable", categoria: "Pago Legal" },
+      { titulo: "Método Apple TV, Peacock TV, MUBI, Rakuten Viki y FlixOlé", categoria: "Streaming" },
+      { titulo: "Método Duolingo PRO 12 Meses", categoria: "Pago Legal" },
+      { titulo: "Clases Básicas de BINs (Desde Cero)", categoria: "BINs" },
+      { titulo: "Método Shop de CCs (Streaming, IA, Gaming y Compras)", categoria: "Shop CCs" },
+      { titulo: "Método Max Platino Mensual y Anual por BIN", categoria: "BINs" },
+      { titulo: "Método Prime Video, YouTube y Spotify por BIN", categoria: "BINs" },
+      { titulo: "Método Canva PRO Autopay & Método Canva Panel", categoria: "BINs / Diseño" },
+      { titulo: "Método Gemini Pro (12 y 18 Meses)", categoria: "Inteligencia Artificial" },
+      { titulo: "Método ChatGPT Plus 4 Meses", categoria: "Inteligencia Artificial" },
+      { titulo: "Método Grok, Leonardo AI y ElevenLabs", categoria: "Inteligencia Artificial" },
+      { titulo: "Método Adobe Creative Cloud 4 Meses & Photoshop 2025", categoria: "Software" },
+      { titulo: "Método Adobe Express Premium 12 Meses", categoria: "Software" },
+      { titulo: "Método CapCut PRO Mensual", categoria: "Software" },
+      { titulo: "Método Microsoft 365 & Office por BIN", categoria: "Software" },
+      { titulo: "Método Autodesk 1 Año", categoria: "Software" },
+      { titulo: "Licencias Windows 10/11 Originales", categoria: "Software" },
+      { titulo: "Método NordVPN (3 Meses) & Surfshark VPN (2 Meses)", categoria: "VPNs" },
+      { titulo: "Método Gmail Infinito, Extrapolar Correos & Correos EDU", categoria: "Cuentas" },
+      { titulo: "Wallets, Bancas Digitales, Izipay y Pasarelas de Pago", categoria: "Finanzas Digitales" },
+      { titulo: "Método Free Fire, Juegos PlayStation y Juegos Gratis Steam", categoria: "Gaming" },
+      { titulo: "Panel SMS (Números Virtuales) & Truco Evitar Número Amazon", categoria: "Herramientas" },
+      { titulo: "OpenBullet, SilverBullet, OBM Pro, Combos ULP, Cookies y Hits", categoria: "Avanzado" },
+      { titulo: "Checkers de Pago, Limpiar IP y Configuraciones", categoria: "Avanzado" },
+      { titulo: "Proveedores Directos, Bots de Venta & Panel de Seguidores", categoria: "Negocio" },
+      { titulo: "Plantillas Canva Publicidad & Excel Organizador de Ventas", categoria: "Recursos" }
+    ];
+
+    function renderMethodsModalList(list) {
+      const container = document.getElementById("methodsListContainer");
+      const label = document.getElementById("methodCountLabel");
+      label.textContent = list.length === listaMetodosCompleta.length
+        ? "Todos los métodos incluidos en tu acceso"
+        : `${list.length} resultado${list.length === 1 ? '' : 's'} encontrado${list.length === 1 ? '' : 's'}`;
+
+      if (list.length === 0) {
+        container.innerHTML = `<p class="text-center text-xs text-neutral-500 py-10">No se encontraron métodos con ese término.</p>`;
+        return;
+      }
+
+      const rows = list.map((m, i) => `
+        <div class="flex items-center justify-between gap-3 px-4 py-3 rounded-xl bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.06] transition-colors">
+          <div class="flex items-center gap-3 min-w-0">
+            <span class="text-[10px] font-mono text-neutral-500 w-5 shrink-0">${String(i + 1).padStart(2, '0')}</span>
+            <div class="min-w-0">
+              <p class="text-xs sm:text-sm font-semibold text-white truncate">${m.titulo}</p>
+              <span class="text-[10px] text-violet-400 font-mono uppercase">${m.categoria}</span>
+            </div>
+          </div>
+          <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-400 bg-emerald-950/60 border border-emerald-800/50 px-2.5 py-0.5 rounded-full shrink-0">
+            Incluido
+          </span>
+        </div>
+      `).join('');
+
+      const extraBanner = `
+        <div class="flex items-center justify-between gap-3 px-4 py-3.5 rounded-xl bg-violet-500/10 border border-violet-500/35 mt-2">
+          <div class="flex items-center gap-2.5">
+            <span class="text-violet-400 font-bold">✦</span>
+            <span class="text-xs sm:text-sm font-bold text-white">... y todos los nuevos métodos y actualizaciones que se suben cada semana.</span>
+          </div>
+        </div>
+      `;
+
+      container.innerHTML = rows + extraBanner;
+    }
+
+    function filterMethods() {
+      const q = document.getElementById("methodSearchInput").value.toLowerCase().trim();
+      const filtered = listaMetodosCompleta.filter(m =>
+        m.titulo.toLowerCase().includes(q) || m.categoria.toLowerCase().includes(q)
+      );
+      renderMethodsModalList(filtered);
+    }
+
+    renderMethodsModalList(listaMetodosCompleta);
+
+    // =========================================================================
+    // GUIA: IMÁGENES DE LAS CAPTURAS (M1.jpg a M9.jpg)
+    // Si subes una carpeta "imagenes/" junto a tu index.html en GitHub,
+    // cambia cada enlace por: "imagenes/M1.jpg", "imagenes/M2.jpg", etc.
+    // =========================================================================
+    const capturasGrupo = [
+      { img: "https://nexostream-vip.netlify.app/imagenes/M1.jpg", titulo: "Grupo 1 · Streaming & BINs", tag: "Interior VIP" },
+      { img: "https://nexostream-vip.netlify.app/imagenes/M2.jpg", titulo: "Grupo 2 · Métodos Legales & IA", tag: "Interior VIP" },
+      { img: "https://nexostream-vip.netlify.app/imagenes/M3.jpg", titulo: "Grupo 3 · Proveedores & Combos", tag: "Interior VIP" },
+      { img: "https://nexostream-vip.netlify.app/imagenes/M4.jpg", titulo: "Herramientas & OpenBullet", tag: "Interior VIP" },
+      { img: "https://nexostream-vip.netlify.app/imagenes/M5.jpg", titulo: "Gemini Pro, Free Fire & Steam", tag: "Interior VIP" },
+      { img: "https://nexostream-vip.netlify.app/imagenes/M6.jpg", titulo: "Pasarelas, Checkers & Adobe", tag: "Interior VIP" },
+      { img: "https://nexostream-vip.netlify.app/imagenes/M7.jpg", titulo: "Canva Pro, Windows & Bots", tag: "Interior VIP" },
+      { img: "https://nexostream-vip.netlify.app/imagenes/M8.jpg", titulo: "Prime Video, Grok & Panel SMS", tag: "Interior VIP" },
+      { img: "https://nexostream-vip.netlify.app/imagenes/M9.jpg", titulo: "Gmail Infinito & Crunchyroll", tag: "Interior VIP" }
+    ];
+
+    const capturesContainer = document.getElementById("captures-container");
+    capturesContainer.innerHTML = capturasGrupo.map(item => `
+      <div onclick="openLightbox('${item.img}', '${item.titulo}')" class="snap-start flex-shrink-0 w-[270px] sm:w-[310px] md:w-[340px] group relative flex flex-col justify-between p-4 rounded-3xl bg-neutral-900/50 border border-neutral-800/80 hover:border-violet-500/60 transition-all duration-300 shadow-xl cursor-pointer hover:scale-[1.02]">
+        <div class="flex items-center justify-between mb-3 px-1">
+          <div class="flex items-center gap-1 text-violet-400 text-xs font-bold">✦ NEXO VIP</div>
+          <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-neutral-950/80 border border-neutral-800 text-[10px] font-semibold text-neutral-300">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+            <span>${item.tag}</span>
+          </div>
+        </div>
+        <div class="relative w-full rounded-2xl overflow-hidden bg-neutral-950 border border-neutral-800/60 flex items-center justify-center min-h-[290px] max-h-[420px]">
+          <img src="${item.img}" alt="${item.titulo}" loading="lazy" class="w-full h-auto object-contain max-h-[420px] group-hover:scale-[1.02] transition-all duration-300" />
+          <div class="absolute inset-0 bg-black/45 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-[2px]">
+            <div class="px-4 py-2 rounded-full bg-neutral-900/95 border border-neutral-700 text-white text-xs font-bold shadow-2xl">
+              🔍 Ampliar captura
+            </div>
+          </div>
+        </div>
+        <div class="mt-3 pt-2.5 border-t border-neutral-900 flex items-center justify-between text-neutral-400 text-[11px] px-1 font-medium">
+          <span class="truncate max-w-[190px]">${item.titulo}</span>
+          <span class="text-violet-400 font-semibold group-hover:underline shrink-0">Ver →</span>
+        </div>
+      </div>
+    `).join('');
+
+    document.getElementById("prev-capture").addEventListener("click", () => {
+      capturesContainer.scrollBy({ left: -340, behavior: "smooth" });
+    });
+    document.getElementById("next-capture").addEventListener("click", () => {
+      capturesContainer.scrollBy({ left: 340, behavior: "smooth" });
+    });
+
+    // =========================================================================
+    // GUIA: CUPONES DE DESCUENTO (NEXOFORO, NEXOYT, NEXOTIKTOK y NEXO10)
+    // Aquí cambias los códigos o los montos cuando apliquen un cupón.
+    // =========================================================================
+    function aplicarCupon() {
+      const input = document.getElementById("coupon-input").value.trim().toLowerCase();
+      const msg = document.getElementById("coupon-msg");
+      const priceNormal = document.getElementById("price-normal");
+      const priceDiscounted = document.getElementById("price-discounted");
+      const newPriceText = document.getElementById("new-price-text");
+      const btnBuy = document.getElementById("btn-buy-vip");
+
+      const cupones15 = ["nexoforo", "nexoyt", "nexotiktok"];
+      const cupon10 = "nexo10";
+
+      if (cupones15.includes(input)) {
+        msg.style.color = "#34d399";
+        msg.textContent = "¡Cupón " + input.toUpperCase() + " aplicado!";
+        priceNormal.classList.add("hidden");
+        priceDiscounted.classList.remove("hidden");
+        priceDiscounted.classList.add("flex");
+        newPriceText.textContent = "$15.00";
+        btnBuy.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hola, usé el cupón " + input.toUpperCase() + " y quiero el acceso al Grupo VIP de Métodos + Panel Streaming por $15.00")}`;
+        document.getElementById("coupon-box").classList.add("hidden");
+      } else if (input === cupon10) {
+        msg.style.color = "#34d399";
+        msg.textContent = "¡Cupón Secreto NEXO10 aplicado!";
+        priceNormal.classList.add("hidden");
+        priceDiscounted.classList.remove("hidden");
+        priceDiscounted.classList.add("flex");
+        newPriceText.textContent = "$10.00";
+        btnBuy.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hola, usé el cupón secreto NEXO10 y quiero el acceso al Grupo VIP de Métodos + Panel Streaming por $10.00")}`;
+        document.getElementById("coupon-box").classList.add("hidden");
+      } else {
+        msg.style.color = "#f87171";
+        msg.textContent = "Cupón inválido.";
+        setTimeout(() => { msg.textContent = ""; }, 3000);
+      }
+    }
+
+    // =========================================================================
+    // GUIA: FUNCIONES DE VENTANAS EMERGENTES (MODALES)
+    // =========================================================================
+    function openModal(id) {
+      const modal = document.getElementById(id);
+      if (modal) {
+        modal.classList.remove("hidden");
+        modal.classList.add("flex");
+      }
+    }
+
+    function closeModal(id) {
+      const modal = document.getElementById(id);
+      if (modal) {
+        modal.classList.add("hidden");
+        modal.classList.remove("flex");
+      }
+    }
+
+    function openLightbox(src, caption) {
+      document.getElementById("lightboxImg").src = src;
+      document.getElementById("lightboxCaption").textContent = caption;
+      openModal("lightboxModal");
+    }
+  </script>
+</body>
+</html>
