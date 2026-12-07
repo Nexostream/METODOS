@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es" class="dark scroll-smooth">
+<html lang="es" class="dark scroll-smooth overflow-x-clip">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -30,10 +30,12 @@
   </script>
 
   <style>
-    body {
+    html, body {
       background-color: #080809;
       color: #ffffff;
       font-family: 'Inter', system-ui, sans-serif;
+      max-width: 100%;
+      overflow-x: clip;
     }
 
     .scrollbar-none::-webkit-scrollbar {
@@ -116,7 +118,7 @@
 </head>
 <body class="bg-[#080809] text-white antialiased overflow-x-clip selection:bg-violet-600 selection:text-white">
 
-  <div class="min-h-[100dvh] bg-[#080809] text-white flex flex-col">
+  <div class="min-h-[100dvh] w-full max-w-full bg-[#080809] text-white flex flex-col overflow-x-clip">
 
     <!-- ===================================================================== -->
     <!-- GUIA: ENCABEZADO SUPERIOR (LOGO, ENLACES DEL MENÚ Y BOTÓN PRINCIPAL)  -->
@@ -124,7 +126,7 @@
     <header class="sticky top-0 z-40 w-full bg-[#080809]/90 backdrop-blur-2xl border-b border-white/[0.08]">
       <div class="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 h-14 sm:h-16 flex items-center justify-between gap-2">
         <div class="flex items-center min-w-0">
-          <a href="#" class="font-extrabold text-base sm:text-2xl tracking-wider sm:tracking-widest text-white flex items-center select-none truncate">
+          <a href="#" class="font-extrabold text-sm sm:text-2xl tracking-wider sm:tracking-widest text-white flex items-center select-none truncate">
             <span>NEXO</span>
             <span class="text-neutral-600 mx-1.5 sm:mx-2 font-light">|</span>
             <span class="text-violet-400">MÉTODOS VIP<span class="text-white text-xs sm:text-base align-super ml-0.5 font-black">™</span></span>
@@ -139,7 +141,7 @@
         </nav>
 
         <div class="flex items-center shrink-0">
-          <a href="#acceso" class="px-4 sm:px-6 py-2 sm:py-2.5 rounded-full bg-violet-600 hover:bg-violet-500 text-white font-extrabold text-[11px] sm:text-xs uppercase tracking-wider transition-all duration-200 shadow-lg shadow-violet-950/60 cursor-pointer active:scale-95">
+          <a href="#acceso" class="px-3.5 sm:px-6 py-2 sm:py-2.5 rounded-full bg-violet-600 hover:bg-violet-500 text-white font-extrabold text-[10px] sm:text-xs uppercase tracking-wider transition-all duration-200 shadow-lg shadow-violet-950/60 cursor-pointer active:scale-95 whitespace-nowrap">
             UNIRME AHORA
           </a>
         </div>
@@ -147,21 +149,21 @@
     </header>
 
     <!-- MAIN -->
-    <main class="flex-1 w-full">
+    <main class="flex-1 w-full max-w-full overflow-x-clip">
 
       <!-- =================================================================== -->
       <!-- GUIA: PORTADA PRINCIPAL (TÍTULO AZUL ELÉCTRICO Y BOTONES DE ACCIÓN)  -->
       <!-- =================================================================== -->
       <section class="relative pt-5 sm:pt-8 pb-8 sm:pb-12 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
-        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[500px] sm:w-[800px] h-[350px] bg-violet-600/15 rounded-full blur-[140px] pointer-events-none"></div>
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[320px] sm:w-[800px] h-[280px] sm:h-[350px] bg-violet-600/15 rounded-full blur-[120px] pointer-events-none"></div>
 
         <div class="relative z-10 flex flex-col items-center text-center space-y-4 sm:space-y-5">
           <div class="space-y-2.5 sm:space-y-3 max-w-4xl mx-auto">
-            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-violet-500/10 border border-violet-500/30 text-violet-400 text-[10px] sm:text-xs font-mono font-bold tracking-widest uppercase">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-violet-500/10 border border-violet-500/30 text-violet-400 text-[10px] sm:text-xs font-mono font-bold tracking-wider sm:tracking-widest uppercase">
               <span class="w-1.5 h-1.5 rounded-full bg-violet-400 animate-pulse"></span>
               3 GRUPOS VIP · MÉTODOS ACTUALIZADOS
             </div>
-            <h1 class="text-2xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight leading-[1.08] uppercase max-w-4xl mx-auto">
+            <h1 class="text-2xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight leading-[1.08] uppercase max-w-4xl mx-auto break-words">
               APRENDE DESDE CERO A SACAR <span class="bg-gradient-to-r from-[#38a3ff] via-[#0084ff] to-[#60b5ff] bg-clip-text text-transparent">CUENTAS STREAMING</span> Y DIGITALES.
             </h1>
           </div>
@@ -176,18 +178,18 @@
           <div class="w-full max-w-[780px] sm:max-w-[800px] mx-auto shadow-2xl">
             <div class="relative group">
               <div class="relative rounded-2xl sm:rounded-3xl p-1 sm:p-1.5 bg-gradient-to-b from-neutral-800/90 via-neutral-900/95 to-neutral-950 border border-neutral-800 shadow-2xl shadow-black overflow-hidden">
-                <div class="flex items-center justify-between px-3.5 sm:px-5 py-2 sm:py-2.5 bg-neutral-950/90 border-b border-neutral-900/80 rounded-t-xl sm:rounded-t-2xl">
-                  <div class="flex items-center gap-2">
-                    <span class="w-2 h-2 rounded-full bg-violet-500 animate-pulse"></span>
-                    <span class="text-[10px] sm:text-xs font-black uppercase tracking-widest text-neutral-200">
+                <div class="flex items-center justify-between px-3 sm:px-5 py-2 sm:py-2.5 bg-neutral-950/90 border-b border-neutral-900/80 rounded-t-xl sm:rounded-t-2xl gap-2">
+                  <div class="flex items-center gap-2 min-w-0">
+                    <span class="w-2 h-2 rounded-full bg-violet-500 animate-pulse shrink-0"></span>
+                    <span class="text-[10px] sm:text-xs font-black uppercase tracking-wider sm:tracking-widest text-neutral-200 truncate">
                       EXPLICACIÓN DEL GRUPO VIP DE MÉTODOS
                     </span>
                   </div>
-                  <div class="flex items-center gap-2 text-[10px] font-mono text-neutral-500 uppercase tracking-wider">
+                  <div class="flex items-center gap-2 text-[10px] font-mono text-neutral-500 uppercase tracking-wider shrink-0">
                     <span class="hidden sm:inline">TUTORIALES PASO A PASO</span>
                     <span class="hidden sm:inline">•</span>
                     <a href="https://youtu.be/AjMGMp7Pvmc" target="_blank" rel="noopener noreferrer" class="text-neutral-400 hover:text-white transition-colors">
-                      Ver en YouTube ↗
+                      YouTube ↗
                     </a>
                   </div>
                 </div>
@@ -199,19 +201,19 @@
             </div>
           </div>
 
-          <p class="text-xs sm:text-base text-neutral-300 font-medium leading-relaxed max-w-2xl mx-auto tracking-wide uppercase">
+          <p class="text-xs sm:text-base text-neutral-300 font-medium leading-relaxed max-w-2xl mx-auto tracking-wide uppercase px-1">
             Accede a 3 grupos privados con clases grabadas, métodos por BINs, CCs, Pago Legal y chat global en <strong class="text-white font-black">NEXO | MÉTODOS VIP</strong>.
           </p>
 
           <!-- BOTONES HERO -->
           <div class="w-full max-w-[760px] mx-auto flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 pt-1">
-            <a href="#acceso" class="w-full sm:flex-1 py-4 px-6 rounded-2xl bg-violet-600 hover:bg-violet-500 text-white font-black text-xs sm:text-sm uppercase tracking-wider transition-all duration-300 cursor-pointer active:scale-[0.98] flex items-center justify-center gap-2 group btn-shimmer glow-purple">
+            <a href="#acceso" class="w-full sm:flex-1 py-4 px-5 rounded-2xl bg-violet-600 hover:bg-violet-500 text-white font-black text-xs sm:text-sm uppercase tracking-wider transition-all duration-300 cursor-pointer active:scale-[0.98] flex items-center justify-center gap-2 group btn-shimmer glow-purple">
               <span>QUIERO INGRESAR AL GRUPO VIP</span>
               <span class="transition-transform duration-300 group-hover:translate-x-1.5 font-bold">→</span>
             </a>
-            <a href="#capturas" class="w-full sm:flex-1 py-3.5 sm:py-4 px-6 rounded-2xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.12] hover:border-white/25 text-white font-bold text-xs sm:text-sm uppercase tracking-wider transition-all duration-300 cursor-pointer active:scale-[0.98] flex items-center justify-center gap-2 group hover:shadow-lg">
+            <a href="#capturas" class="w-full sm:flex-1 py-3.5 sm:py-4 px-5 rounded-2xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.12] hover:border-white/25 text-white font-bold text-xs sm:text-sm uppercase tracking-wider transition-all duration-300 cursor-pointer active:scale-[0.98] flex items-center justify-center gap-2 group hover:shadow-lg">
               <span>VER CAPTURAS POR DENTRO</span>
-              <svg class="w-4 h-4 text-violet-400 transition-transform duration-300 group-hover:scale-110" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <svg class="w-4 h-4 text-violet-400 transition-transform duration-300 group-hover:scale-110 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
               </svg>
@@ -225,7 +227,7 @@
       <!-- Las tarjetas se generan desde el script de abajo (fila1Tarjetas y    -->
       <!-- fila2Tarjetas).                                                     -->
       <!-- =================================================================== -->
-      <section id="metodos-disponibles" class="relative w-full pt-8 sm:pt-12 pb-6 sm:pb-10 bg-[#080809] border-y border-white/[0.06] overflow-hidden">
+      <section id="metodos-disponibles" class="relative w-full max-w-full pt-8 sm:pt-12 pb-6 sm:pb-10 bg-[#080809] border-y border-white/[0.06] overflow-hidden">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div class="space-y-1">
             <div class="inline-flex items-center gap-2">
@@ -242,16 +244,16 @@
             onclick="openModal('methodsModal')"
             class="w-full sm:w-auto px-5 py-3 rounded-2xl bg-violet-500/15 hover:bg-violet-600 border border-violet-500/45 text-violet-300 hover:text-white font-extrabold text-xs uppercase tracking-wider transition-all duration-200 cursor-pointer flex items-center justify-center gap-2 shrink-0"
           >
-            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 6h16M4 12h16M4 18h16"></path>
             </svg>
             <span>Ver lista completa</span>
           </button>
         </div>
 
-        <div class="relative w-full overflow-hidden py-3 sm:py-5 space-y-4 sm:space-y-5 select-none">
-          <div class="absolute top-0 bottom-0 left-0 w-16 sm:w-32 bg-gradient-to-r from-[#080809] to-transparent z-20 pointer-events-none"></div>
-          <div class="absolute top-0 bottom-0 right-0 w-16 sm:w-32 bg-gradient-to-l from-[#080809] to-transparent z-20 pointer-events-none"></div>
+        <div class="relative w-full max-w-full overflow-hidden py-3 sm:py-5 space-y-4 sm:space-y-5 select-none">
+          <div class="absolute top-0 bottom-0 left-0 w-10 sm:w-32 bg-gradient-to-r from-[#080809] to-transparent z-20 pointer-events-none"></div>
+          <div class="absolute top-0 bottom-0 right-0 w-10 sm:w-32 bg-gradient-to-l from-[#080809] to-transparent z-20 pointer-events-none"></div>
 
           <!-- Fila 1 -->
           <div class="w-full overflow-hidden flex">
@@ -269,7 +271,7 @@
       <!-- GUIA: CARRUSEL DE CAPTURAS DEL INTERIOR (M1.jpg a M9.jpg)           -->
       <!-- Las imágenes se editan abajo en la lista "capturasGrupo".           -->
       <!-- =================================================================== -->
-      <section id="capturas" class="py-16 sm:py-24 bg-neutral-950/60 border-t border-neutral-900/60 relative select-none">
+      <section id="capturas" class="py-16 sm:py-24 bg-neutral-950/60 border-t border-neutral-900/60 relative select-none overflow-hidden">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
             <div class="space-y-3 max-w-2xl">
@@ -295,9 +297,9 @@
             </div>
           </div>
 
-          <div class="relative -mx-4 sm:-mx-6 lg:-mx-8 px-4 sm:px-6 lg:px-8">
-            <div class="absolute top-0 bottom-0 left-0 w-8 sm:w-16 bg-gradient-to-r from-[#080809] to-transparent z-10 pointer-events-none"></div>
-            <div class="absolute top-0 bottom-0 right-0 w-8 sm:w-16 bg-gradient-to-l from-[#080809] to-transparent z-10 pointer-events-none"></div>
+          <div class="relative w-full overflow-hidden">
+            <div class="absolute top-0 bottom-0 left-0 w-6 sm:w-16 bg-gradient-to-r from-[#080809] to-transparent z-10 pointer-events-none"></div>
+            <div class="absolute top-0 bottom-0 right-0 w-6 sm:w-16 bg-gradient-to-l from-[#080809] to-transparent z-10 pointer-events-none"></div>
 
             <div id="captures-container" class="flex gap-4 sm:gap-6 overflow-x-auto scrollbar-none scroll-smooth pb-4 pt-1 snap-x snap-mandatory"></div>
           </div>
@@ -306,8 +308,6 @@
 
       <!-- =================================================================== -->
       <!-- GUIA: TARJETA DE ACCESO VIP ($19.99), CUPONES, PANEL STREAMING Y WEB -->
-      <!-- Aquí se cambia el precio base, los beneficios incluidos y el botón  -->
-      <!-- hacia https://nexostream-vip.netlify.app/.                        -->
       <!-- =================================================================== -->
       <section id="acceso" class="py-16 sm:py-28 bg-[#080809] px-4 sm:px-6 lg:px-8 border-t border-white/[0.08]">
         <div class="max-w-4xl mx-auto space-y-12">
@@ -319,9 +319,8 @@
             </p>
           </div>
 
-          <!-- TARJETA PRINCIPAL DE ACCESO -->
-          <div class="max-w-lg mx-auto relative flex flex-col p-7 sm:p-10 rounded-3xl bg-[#101014]/90 backdrop-blur-2xl border-2 border-violet-500/70 shadow-[0_0_45px_rgba(139,92,246,0.22)]">
-            <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-gradient-to-r from-violet-600 to-fuchsia-600 text-white text-[10px] font-black uppercase tracking-widest py-1.5 px-4 rounded-full shadow-lg whitespace-nowrap">
+          <div class="max-w-lg mx-auto relative flex flex-col p-6 sm:p-10 rounded-3xl bg-[#101014]/90 backdrop-blur-2xl border-2 border-violet-500/70 shadow-[0_0_45px_rgba(139,92,246,0.22)]">
+            <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-gradient-to-r from-violet-600 to-fuchsia-600 text-white text-[10px] font-black uppercase tracking-widest py-1.5 px-3.5 rounded-full shadow-lg whitespace-nowrap">
               3 GRUPOS VIP + PANEL STREAMING
             </div>
 
@@ -329,15 +328,13 @@
               <span class="text-[10px] font-mono uppercase tracking-wider px-2.5 py-0.5 rounded font-bold bg-violet-500/15 text-violet-300 border border-violet-500/30">
                 ACCESO DE POR VIDA
               </span>
-              <h4 class="text-2xl font-black text-white">Membresía Métodos Streaming VIP</h4>
+              <h4 class="text-xl sm:text-2xl font-black text-white">Membresía Métodos Streaming VIP</h4>
 
-              <!-- PRECIO NORMAL -->
               <div id="price-normal" class="flex items-baseline justify-center gap-1.5 pt-2">
                 <span class="text-4xl sm:text-5xl font-black text-white">$19.99</span>
                 <span class="text-xs sm:text-sm text-neutral-400 font-medium">USD / pago único</span>
               </div>
 
-              <!-- PRECIO CON CUPÓN -->
               <div id="price-discounted" class="hidden flex-col items-center pt-2 space-y-1">
                 <span class="text-sm text-neutral-500 line-through">$19.99 USD</span>
                 <div class="flex items-baseline gap-1.5">
@@ -350,9 +347,8 @@
               </div>
             </div>
 
-            <!-- CAJA DE CUPÓN -->
             <div id="coupon-box" class="mb-6">
-              <div class="flex gap-2">
+              <div class="flex flex-col xs:flex-row sm:flex-row gap-2">
                 <input
                   id="coupon-input"
                   type="text"
@@ -362,7 +358,7 @@
                 <button
                   type="button"
                   onclick="aplicarCupon()"
-                  class="px-5 py-3 rounded-xl bg-violet-500/15 hover:bg-violet-600 border border-violet-500/40 text-violet-300 hover:text-white font-bold text-xs uppercase tracking-wider transition-all cursor-pointer"
+                  class="px-5 py-3 rounded-xl bg-violet-500/15 hover:bg-violet-600 border border-violet-500/40 text-violet-300 hover:text-white font-bold text-xs uppercase tracking-wider transition-all cursor-pointer shrink-0"
                 >
                   Aplicar
                 </button>
@@ -370,26 +366,25 @@
               <p id="coupon-msg" class="text-center text-xs mt-2 min-h-[16px] font-medium"></p>
             </div>
 
-            <!-- LISTA DE INCLUIDOS -->
             <ul class="space-y-3 mb-8 text-xs sm:text-sm text-neutral-300">
               <li class="flex items-start gap-3">
-                <span class="text-violet-400 font-bold mt-0.5">✦</span>
+                <span class="text-violet-400 font-bold mt-0.5 shrink-0">✦</span>
                 <span><strong>Acceso permanente</strong> a los 3 Grupos VIP sin pagos recurrentes.</span>
               </li>
               <li class="flex items-start gap-3">
-                <span class="text-emerald-400 font-bold mt-0.5">✦</span>
+                <span class="text-emerald-400 font-bold mt-0.5 shrink-0">✦</span>
                 <span><strong>Incluye Panel Streaming</strong> para abastecerte o revender de inmediato.</span>
               </li>
               <li class="flex items-start gap-3">
-                <span class="text-violet-400 font-bold mt-0.5">✦</span>
+                <span class="text-violet-400 font-bold mt-0.5 shrink-0">✦</span>
                 <span><strong>CLASES DESDE LO BÁSICO:</strong> aprende aunque nunca hayas sacado una cuenta.</span>
               </li>
               <li class="flex items-start gap-3">
-                <span class="text-violet-400 font-bold mt-0.5">✦</span>
+                <span class="text-violet-400 font-bold mt-0.5 shrink-0">✦</span>
                 <span><strong>VIDEOS TUTORIALES</strong> paso a paso y clases en vivo.</span>
               </li>
               <li class="flex items-start gap-3">
-                <span class="text-violet-400 font-bold mt-0.5">✦</span>
+                <span class="text-violet-400 font-bold mt-0.5 shrink-0">✦</span>
                 <span><strong>ACTUALIZACIONES</strong> constantes de métodos y <strong>CHAT GLOBAL</strong> exclusivo compra/venta.</span>
               </li>
             </ul>
@@ -400,7 +395,7 @@
                 href="https://wa.me/593991296279?text=Hola%2C%20quiero%20el%20acceso%20al%20Grupo%20VIP%20de%20M%C3%A9todos%20+%20Panel%20Streaming%20por%20%2419.99"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="w-full block text-center py-4 rounded-2xl bg-violet-600 hover:bg-violet-500 text-white font-black text-sm uppercase tracking-wider transition-all duration-300 shadow-lg hover:scale-[1.02] active:scale-[0.98] btn-shimmer glow-purple"
+                class="w-full block text-center py-4 rounded-2xl bg-violet-600 hover:bg-violet-500 text-white font-black text-xs sm:text-sm uppercase tracking-wider transition-all duration-300 shadow-lg hover:scale-[1.02] active:scale-[0.98] btn-shimmer glow-purple"
               >
                 INGRESAR AL GRUPO VIP →
               </a>
@@ -411,7 +406,7 @@
                 rel="noopener noreferrer"
                 class="w-full block text-center py-3.5 rounded-2xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.14] text-neutral-200 hover:text-white font-bold text-xs uppercase tracking-wider transition-all"
               >
-                🌐 Ir a la Web de Información Principal
+                🌐 Ir a la Web de Información
               </a>
             </div>
             <p class="text-[10px] text-center text-neutral-500 uppercase tracking-wider mt-3">
@@ -436,7 +431,7 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-          <div class="p-7 rounded-[28px] bg-[#101016]/85 border border-white/[0.09] space-y-3 hover:border-violet-500/40 transition-all">
+          <div class="p-6 sm:p-7 rounded-[28px] bg-[#101016]/85 border border-white/[0.09] space-y-3 hover:border-violet-500/40 transition-all">
             <div class="w-10 h-10 rounded-xl bg-violet-500/15 border border-violet-500/30 flex items-center justify-center text-violet-400 font-bold">01</div>
             <h4 class="text-lg font-black text-white">Métodos por BINs</h4>
             <p class="text-xs sm:text-sm text-neutral-400 font-light leading-relaxed">
@@ -444,7 +439,7 @@
             </p>
           </div>
 
-          <div class="p-7 rounded-[28px] bg-[#101016]/85 border border-white/[0.09] space-y-3 hover:border-violet-500/40 transition-all">
+          <div class="p-6 sm:p-7 rounded-[28px] bg-[#101016]/85 border border-white/[0.09] space-y-3 hover:border-violet-500/40 transition-all">
             <div class="w-10 h-10 rounded-xl bg-violet-500/15 border border-violet-500/30 flex items-center justify-center text-violet-400 font-bold">02</div>
             <h4 class="text-lg font-black text-white">Métodos por CCs Premium</h4>
             <p class="text-xs sm:text-sm text-neutral-400 font-light leading-relaxed">
@@ -452,7 +447,7 @@
             </p>
           </div>
 
-          <div class="p-7 rounded-[28px] bg-[#101016]/85 border border-white/[0.09] space-y-3 hover:border-violet-500/40 transition-all">
+          <div class="p-6 sm:p-7 rounded-[28px] bg-[#101016]/85 border border-white/[0.09] space-y-3 hover:border-violet-500/40 transition-all">
             <div class="w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-bold">03</div>
             <h4 class="text-lg font-black text-white">Métodos Legales</h4>
             <p class="text-xs sm:text-sm text-neutral-400 font-light leading-relaxed">
@@ -460,7 +455,7 @@
             </p>
           </div>
 
-          <div class="p-7 rounded-[28px] bg-[#101016]/85 border border-white/[0.09] space-y-3 hover:border-violet-500/40 transition-all">
+          <div class="p-6 sm:p-7 rounded-[28px] bg-[#101016]/85 border border-white/[0.09] space-y-3 hover:border-violet-500/40 transition-all">
             <div class="w-10 h-10 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-400 font-bold">04</div>
             <h4 class="text-lg font-black text-white">Combos y Hits Premium</h4>
             <p class="text-xs sm:text-sm text-neutral-400 font-light leading-relaxed">
@@ -468,7 +463,7 @@
             </p>
           </div>
 
-          <div class="p-7 rounded-[28px] bg-[#101016]/85 border border-white/[0.09] space-y-3 hover:border-violet-500/40 transition-all">
+          <div class="p-6 sm:p-7 rounded-[28px] bg-[#101016]/85 border border-white/[0.09] space-y-3 hover:border-violet-500/40 transition-all">
             <div class="w-10 h-10 rounded-xl bg-sky-500/15 border border-sky-500/30 flex items-center justify-center text-sky-400 font-bold">05</div>
             <h4 class="text-lg font-black text-white">Pines y Tarjetas Virtuales</h4>
             <p class="text-xs sm:text-sm text-neutral-400 font-light leading-relaxed">
@@ -476,7 +471,7 @@
             </p>
           </div>
 
-          <div class="p-7 rounded-[28px] bg-gradient-to-br from-violet-950/40 to-[#101016] border border-violet-500/30 space-y-3 flex flex-col justify-between">
+          <div class="p-6 sm:p-7 rounded-[28px] bg-gradient-to-br from-violet-950/40 to-[#101016] border border-violet-500/30 space-y-3 flex flex-col justify-between">
             <div class="space-y-2">
               <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-violet-400">COMUNIDAD ACTIVA</span>
               <h4 class="text-lg font-black text-white">Y muchos métodos más...</h4>
@@ -493,14 +488,14 @@
       </section>
 
       <!-- =================================================================== -->
-      <!-- GUIA: CIERRE FINAL Y BOTONES DE WHATSAPP / WEB PRINCIPAL            -->
+      <!-- GUIA: CIERRE FINAL Y BOTONES DE WHATSAPP / WEB DE INFORMACIÓN      -->
       <!-- =================================================================== -->
       <section class="relative py-20 sm:py-28 overflow-hidden text-center px-4 sm:px-6 lg:px-8 border-t border-white/[0.06]">
-        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-violet-600/15 rounded-full blur-[130px] pointer-events-none"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[320px] sm:w-[600px] h-[240px] sm:h-[300px] bg-violet-600/15 rounded-full blur-[120px] pointer-events-none"></div>
         <div class="relative z-10 max-w-3xl mx-auto space-y-6 sm:space-y-8">
           <div class="space-y-3">
             <span class="text-[10px] font-black uppercase tracking-widest text-violet-400">DEJA DE DEPENDER DE TERCEROS</span>
-            <h3 class="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight uppercase">
+            <h3 class="text-2xl sm:text-5xl font-black text-white tracking-tight leading-tight uppercase">
               Aprende a crear tus propias cuentas y multiplica tus ganancias.
             </h3>
             <p class="text-xs sm:text-base text-neutral-400 max-w-xl mx-auto">
@@ -510,7 +505,7 @@
           <div class="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">
             <a href="https://wa.me/593991296279?text=Hola%2C%20quiero%20ingresar%20a%20los%203%20Grupos%20VIP%20de%20M%C3%A9todos%20Streaming%20+%20Panel%20Streaming." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-8 sm:px-12 py-4 sm:py-5 rounded-full bg-violet-600 hover:bg-violet-500 text-white font-black text-xs sm:text-sm uppercase tracking-wider transition-all duration-300 cursor-pointer active:scale-[0.98] inline-flex items-center justify-center gap-2.5 group btn-shimmer glow-purple">
               <span>INGRESAR AHORA POR WHATSAPP</span>
-              <span class="group-hover:translate-x-1.5 transition-transform duration-300 font-bold">→</span>
+              <span class="transition-transform duration-300 group-hover:translate-x-1.5 font-bold">→</span>
             </a>
             <a href="https://nexostream-vip.netlify.app/" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-7 sm:px-9 py-4 sm:py-5 rounded-full bg-neutral-900/90 hover:bg-neutral-800 border border-neutral-700/80 hover:border-neutral-500 text-white font-extrabold text-xs sm:text-sm uppercase tracking-wider transition-all duration-300 shadow-xl cursor-pointer active:scale-[0.98] inline-flex items-center justify-center gap-2">
               <span>🌐 Ir a la Web de Información</span>
@@ -544,7 +539,6 @@
 
   <!-- ===================================================================== -->
   <!-- GUIA: GLOBO FLOTANTE DE WHATSAPP (SUBIDO PARA EVITAR PUBLICIDAD)       -->
-  <!-- Para moverlo más arriba o abajo, cambia bottom-24 y sm:bottom-20.     -->
   <!-- ===================================================================== -->
   <div class="fixed bottom-24 sm:bottom-20 right-4 sm:right-6 z-40 flex items-center gap-3 select-none">
     <div id="wa-bubble" class="hidden sm:flex items-center gap-2.5 px-3.5 py-2 rounded-2xl bg-neutral-950/95 border border-neutral-800 text-xs shadow-2xl backdrop-blur-xl">
@@ -585,7 +579,6 @@
         </button>
       </div>
 
-      <!-- Buscador -->
       <div class="py-4 space-y-2">
         <div class="relative">
           <svg class="w-4 h-4 text-neutral-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -605,10 +598,8 @@
         </div>
       </div>
 
-      <!-- Lista -->
       <div id="methodsListContainer" class="flex-1 overflow-y-auto custom-scroll pr-1 space-y-2"></div>
 
-      <!-- Pie Modal -->
       <div class="pt-4 mt-4 border-t border-white/[0.08] flex flex-col sm:flex-row items-center justify-between gap-3">
         <p class="text-xs text-neutral-400 text-center sm:text-left">¿Listo para aprender y sacar tus propias cuentas?</p>
         <a href="#acceso" onclick="closeModal('methodsModal')" class="w-full sm:w-auto px-6 py-3 rounded-xl bg-violet-600 hover:bg-violet-500 text-white font-black text-xs uppercase tracking-wider text-center transition-all">
@@ -637,7 +628,6 @@
 
     // =========================================================================
     // GUIA: TARJETAS DEL DOBLE CARRUSEL SUPERIOR (FILA 1 Y FILA 2)
-    // Agrega, borra o edita objetos aquí para cambiar los cuadros del carrusel.
     // =========================================================================
     const fila1Tarjetas = [
       { titulo: "NETFLIX 4K & PERFILES", subtitulo: "Pago Legal, Nigeria & BIN", color: "from-red-950 to-neutral-950", borde: "border-red-500/30", cat: "Streaming" },
@@ -667,11 +657,11 @@
       const container = document.getElementById(containerId);
       const loopItems = [...items, ...items];
       container.innerHTML = loopItems.map(item => `
-        <div onclick="openModal('methodsModal')" class="w-60 sm:w-68 aspect-video rounded-2xl bg-gradient-to-br ${item.color} border ${item.borde} hover:border-violet-400 p-5 flex flex-col justify-between flex-shrink-0 shadow-xl cursor-pointer transition-all hover:scale-[1.03]">
+        <div onclick="openModal('methodsModal')" class="w-52 sm:w-68 aspect-video rounded-2xl bg-gradient-to-br ${item.color} border ${item.borde} hover:border-violet-400 p-4 sm:p-5 flex flex-col justify-between flex-shrink-0 shadow-xl cursor-pointer transition-all hover:scale-[1.03]">
           <span class="text-[10px] font-mono uppercase tracking-widest text-neutral-400">${item.cat}</span>
           <div>
-            <h4 class="text-sm sm:text-base font-black text-white tracking-tight leading-snug">${item.titulo}</h4>
-            <p class="text-xs text-neutral-300 mt-1">${item.subtitulo}</p>
+            <h4 class="text-xs sm:text-base font-black text-white tracking-tight leading-snug">${item.titulo}</h4>
+            <p class="text-[11px] sm:text-xs text-neutral-300 mt-1">${item.subtitulo}</p>
           </div>
         </div>
       `).join('');
@@ -682,7 +672,6 @@
 
     // =========================================================================
     // GUIA: LISTA COMPLETA DEL BOTÓN "VER LISTA COMPLETA" (CON BUSCADOR)
-    // Agrega o quita líneas aquí para actualizar la ventana emergente.
     // =========================================================================
     const listaMetodosCompleta = [
       { titulo: "Método Netflix Renovable & Perfiles Extras", categoria: "Pago Legal" },
@@ -773,8 +762,6 @@
 
     // =========================================================================
     // GUIA: IMÁGENES DE LAS CAPTURAS (M1.jpg a M9.jpg)
-    // Si subes una carpeta "imagenes/" junto a tu index.html en GitHub,
-    // cambia cada enlace por: "imagenes/M1.jpg", "imagenes/M2.jpg", etc.
     // =========================================================================
     const capturasGrupo = [
       { img: "https://nexostream-vip.netlify.app/imagenes/M1.jpg", titulo: "Grupo 1 · Streaming & BINs", tag: "Interior VIP" },
@@ -790,7 +777,7 @@
 
     const capturesContainer = document.getElementById("captures-container");
     capturesContainer.innerHTML = capturasGrupo.map(item => `
-      <div onclick="openLightbox('${item.img}', '${item.titulo}')" class="snap-start flex-shrink-0 w-[270px] sm:w-[310px] md:w-[340px] group relative flex flex-col justify-between p-4 rounded-3xl bg-neutral-900/50 border border-neutral-800/80 hover:border-violet-500/60 transition-all duration-300 shadow-xl cursor-pointer hover:scale-[1.02]">
+      <div onclick="openLightbox('${item.img}', '${item.titulo}')" class="snap-start flex-shrink-0 w-[260px] sm:w-[310px] md:w-[340px] group relative flex flex-col justify-between p-4 rounded-3xl bg-neutral-900/50 border border-neutral-800/80 hover:border-violet-500/60 transition-all duration-300 shadow-xl cursor-pointer hover:scale-[1.02]">
         <div class="flex items-center justify-between mb-3 px-1">
           <div class="flex items-center gap-1 text-violet-400 text-xs font-bold">✦ NEXO VIP</div>
           <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-neutral-950/80 border border-neutral-800 text-[10px] font-semibold text-neutral-300">
@@ -798,8 +785,8 @@
             <span>${item.tag}</span>
           </div>
         </div>
-        <div class="relative w-full rounded-2xl overflow-hidden bg-neutral-950 border border-neutral-800/60 flex items-center justify-center min-h-[290px] max-h-[420px]">
-          <img src="${item.img}" alt="${item.titulo}" loading="lazy" class="w-full h-auto object-contain max-h-[420px] group-hover:scale-[1.02] transition-all duration-300" />
+        <div class="relative w-full rounded-2xl overflow-hidden bg-neutral-950 border border-neutral-800/60 flex items-center justify-center min-h-[260px] max-h-[400px]">
+          <img src="${item.img}" alt="${item.titulo}" loading="lazy" class="w-full h-auto object-contain max-h-[400px] group-hover:scale-[1.02] transition-all duration-300" />
           <div class="absolute inset-0 bg-black/45 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-[2px]">
             <div class="px-4 py-2 rounded-full bg-neutral-900/95 border border-neutral-700 text-white text-xs font-bold shadow-2xl">
               🔍 Ampliar captura
@@ -807,22 +794,21 @@
           </div>
         </div>
         <div class="mt-3 pt-2.5 border-t border-neutral-900 flex items-center justify-between text-neutral-400 text-[11px] px-1 font-medium">
-          <span class="truncate max-w-[190px]">${item.titulo}</span>
+          <span class="truncate max-w-[180px]">${item.titulo}</span>
           <span class="text-violet-400 font-semibold group-hover:underline shrink-0">Ver →</span>
         </div>
       </div>
     `).join('');
 
     document.getElementById("prev-capture").addEventListener("click", () => {
-      capturesContainer.scrollBy({ left: -340, behavior: "smooth" });
+      capturesContainer.scrollBy({ left: -300, behavior: "smooth" });
     });
     document.getElementById("next-capture").addEventListener("click", () => {
-      capturesContainer.scrollBy({ left: 340, behavior: "smooth" });
+      capturesContainer.scrollBy({ left: 300, behavior: "smooth" });
     });
 
     // =========================================================================
     // GUIA: CUPONES DE DESCUENTO (NEXOFORO, NEXOYT, NEXOTIKTOK y NEXO10)
-    // Aquí cambias los códigos o los montos cuando apliquen un cupón.
     // =========================================================================
     function aplicarCupon() {
       const input = document.getElementById("coupon-input").value.trim().toLowerCase();
