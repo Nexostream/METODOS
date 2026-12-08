@@ -537,37 +537,44 @@
 
   </div>
 
-  <!-- ===================================================================== -->
+<!-- ===================================================================== -->
   <!-- GUIA: GLOBO FLOTANTE DE WHATSAPP (SUBIDO PARA EVITAR PUBLICIDAD)       -->
   <!-- ===================================================================== -->
-  <div class="fixed bottom-24 sm:bottom-20 right-4 sm:right-6 z-40 flex items-center gap-3 select-none">
-    <div id="wa-bubble" class="hidden sm:flex items-center gap-2.5 px-3.5 py-2 rounded-2xl bg-neutral-950/95 border border-neutral-800 text-xs shadow-2xl backdrop-blur-xl">
-      <span class="relative flex h-2 w-2">
-        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-        <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
-      </span>
-      <a href="https://wa.me/593991296279?text=%C2%A1Hola!%20Tengo%20una%20duda%20sobre%20los%20Grupos%20VIP%20de%20M%C3%A9todos." target="_blank" rel="noopener noreferrer" class="flex flex-col text-left hover:opacity-90 transition-opacity">
-        <span class="text-white font-bold tracking-tight text-[11px]">¿Tienes preguntas?</span>
-        <span class="text-neutral-400 text-[10px]">Chatea con Soporte</span>
+  <div class="fixed bottom-24 sm:bottom-20 right-4 sm:right-6 z-40 flex flex-col items-end gap-3 select-none">
+    <div class="flex items-center gap-2.5">
+      <div id="wa-bubble" class="hidden sm:flex items-center gap-2.5 px-3.5 py-2 rounded-2xl bg-neutral-950/95 border border-neutral-800 text-xs shadow-2xl backdrop-blur-xl">
+        <span class="relative flex h-2 w-2">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+        </span>
+        <a href="https://wa.me/593991296279?text=%C2%A1Hola!%20Tengo%20una%20duda%20sobre%20los%20Grupos%20VIP%20de%20M%C3%A9todos." target="_blank" rel="noopener noreferrer" class="flex flex-col text-left hover:opacity-90 transition-opacity">
+          <span class="text-white font-bold tracking-tight text-[11px]">¿Tienes preguntas?</span>
+          <span class="text-neutral-400 text-[10px]">Chatea con Soporte</span>
+        </a>
+        <button type="button" onclick="document.getElementById('wa-bubble').remove()" class="ml-1 p-1 text-neutral-500 hover:text-white rounded-lg hover:bg-neutral-900 transition-colors cursor-pointer" title="Cerrar mensaje">
+          ✕
+        </button>
+      </div>
+
+      <a href="https://wa.me/593991296279?text=%C2%A1Hola!%20Quisiera%20ingresar%20a%20los%20Grupos%20VIP%20de%20M%C3%A9todos." target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp" class="relative group flex items-center justify-center w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white shadow-xl shadow-emerald-950/60 hover:shadow-emerald-500/40 hover:scale-110 active:scale-95 transition-all duration-300 cursor-pointer">
+        <span class="absolute inset-0 rounded-full bg-[#25D366] opacity-30 animate-ping group-hover:opacity-50"></span>
+        <svg class="w-8 h-8 relative z-10 transition-transform duration-300 group-hover:rotate-6" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+          <ellipse cx="32" cy="24" rx="7" ry="9" fill="currentColor" stroke="none"/>
+          <circle cx="32" cy="38" r="5.5" fill="currentColor" stroke="none"/>
+          <path d="M26 32 L13 21 L8 34" />
+          <path d="M25 36 L10 33 L7 47" />
+          <path d="M26 40 L14 45 L13 57" />
+          <path d="M38 32 L51 21 L56 34" />
+          <path d="M39 36 L54 33 L57 47" />
+          <path d="M38 40 L50 45 L51 57" />
+        </svg>
+        <span class="absolute top-0 right-0 w-3.5 h-3.5 bg-emerald-300 border-2 border-black rounded-full z-20"></span>
       </a>
-      <button type="button" onclick="document.getElementById('wa-bubble').remove()" class="ml-1 p-1 text-neutral-500 hover:text-white rounded-lg hover:bg-neutral-900 transition-colors cursor-pointer" title="Cerrar mensaje">
-        ✕
-      </button>
     </div>
 
-    <a href="https://wa.me/593991296279?text=%C2%A1Hola!%20Quisiera%20ingresar%20a%20los%20Grupos%20VIP%20de%20M%C3%A9todos." target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp" class="relative group flex items-center justify-center w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white shadow-xl shadow-emerald-950/60 hover:shadow-emerald-500/40 hover:scale-110 active:scale-95 transition-all duration-300 cursor-pointer">
-      <span class="absolute inset-0 rounded-full bg-[#25D366] opacity-30 animate-ping group-hover:opacity-50"></span>
-<svg class="w-8 h-8 relative z-10 transition-transform duration-300 group-hover:rotate-6" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
-  <ellipse cx="32" cy="24" rx="7" ry="9" fill="currentColor" stroke="none"/>
-  <circle cx="32" cy="38" r="5.5" fill="currentColor" stroke="none"/>
-  <path d="M26 32 L13 21 L8 34" />
-  <path d="M25 36 L10 33 L7 47" />
-  <path d="M26 40 L14 45 L13 57" />
-  <path d="M38 32 L51 21 L56 34" />
-  <path d="M39 36 L54 33 L57 47" />
-  <path d="M38 40 L50 45 L51 57" />
-</svg> </svg>
-      <span class="absolute top-0 right-0 w-3.5 h-3.5 bg-emerald-300 border-2 border-black rounded-full z-20"></span>
+    <a href="https://nexostream-vip.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Ver más info y beneficios" class="group flex items-center gap-2.5 px-4 py-2.5 rounded-full bg-[#11131a]/95 hover:bg-violet-600 border border-white/15 hover:border-violet-600 text-white shadow-2xl backdrop-blur-xl transition-all duration-300 hover:scale-105 active:scale-95">
+      <span class="w-2 h-2 rounded-full bg-violet-400 group-hover:bg-white animate-pulse"></span>
+      <span class="text-[11px] font-extrabold uppercase tracking-wider whitespace-nowrap">Ver más info y beneficios →</span>
     </a>
   </div>
 
